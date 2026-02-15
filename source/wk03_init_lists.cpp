@@ -6,8 +6,11 @@
 // 
 // Modified app code for Program 13-1 on pp. 732-734 of Gaddis 9E
 //----------------------------------------------------------------------
+
+// use double quotes for .h files in your project folder(s) 
 #include "Rectangle.h"
 
+// use angle brackets for system files (these may or may not use .h)
 #include <cstdlib>
 #include <iostream>
 #include <vector>
