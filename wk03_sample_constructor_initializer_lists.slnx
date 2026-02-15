@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="wk03_sample_constructor_initializer_lists/wk03_sample_constructor_initializer_lists.vcxproj" />
+</Solution>
